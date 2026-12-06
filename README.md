@@ -42,10 +42,6 @@
 ![snake github contribution](https://raw.githubusercontent.com/rohitkandari78/rohitkandari78/output/github-contribution-grid-snake.svg)
 
 ---
-
-### 📫 Connect with me:
-•⁠  ⁠📧 Email: *rohitkandari148@gmail.com*
-•⁠  ⁠🔭 I’m currently learning *Next.js and Cloud Computing*
 *
 
 
