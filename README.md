@@ -1,4 +1,4 @@
-
+..
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Hi%2C%20I'm%20Rohit%20singh%20kandari&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Learner%20%E2%80%A2%20Builder&descAlignY=58&descSize=20" width="100%"/>
