@@ -1,45 +1,74 @@
-## Hi, I'm Rohit Singh Kandari 👋
+<!-- ==================== SNOWFALL 3D HERO ==================== -->
+<div align="center">
 
-**Software Developer** focused on building clean, responsive web applications and strengthening core problem-solving in **Java, Python, and React**.
+<img src="./assets/snow-hero.svg" width="100%" alt="Snowfall 3D Hero" />
 
-- 🔭 Currently building projects with **React**, **JavaScript**, and **Python**
-- 🌱 Deepening my understanding of **Data Structures, Backend APIs, and System Design**
-- 🤝 Open to collaborating on **web apps** and **open-source projects**
-- 📫 Reach me at **YOUR-EMAIL@gmail.com**
+<br/>
 
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=BAE6FD&center=true&vCenter=true&width=600&lines=Building+cool+things+with+code+%E2%9D%84%EF%B8%8F;Learning+something+new+every+day+%F0%9F%93%9A;Turning+ideas+into+projects+%E2%9C%A8;Coffee+%E2%98%95+%2B+Code+%F0%9F%92%BB+%3D+Happy+me+%F0%9F%A9%B5" alt="Typing SVG" />
+</a>
 
-### Tech Stack
+<br/><br/>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Java` · `Python` · `JavaScript (ES6+)` · `HTML5` · `CSS3` |
-| **Frontend** | `React` · `Responsive UI` |
-| **Tools & Workflow** | `Git` · `GitHub` · `VS Code` |
+<img src="https://komarev.com/ghpvc/?username=rohitkandari78&label=Profile+Views&color=38BDF8&style=for-the-badge&labelColor=0f172a" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/rohitkandari78?style=for-the-badge&logo=github&color=818CF8&labelColor=0f172a" alt="Followers" />
+<img src="https://img.shields.io/github/stars/rohitkandari78?style=for-the-badge&logo=starship&color=60A5FA&labelColor=0f172a" alt="Stars" />
 
----
+</div>
 
-### Featured Projects
+<br/>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Project One](https://github.com/rohitkandari78)** | Short 1-line summary of what problem it solves. | `React` · `JavaScript` |
-| **[Project Two](https://github.com/rohitkandari78)** | Short 1-line summary of key features or impact. | `Python` · `API` |
-| **[Project Three](https://github.com/rohitkandari78)** | Short 1-line summary of your Java / DSA or web work. | `Java` · `HTML/CSS` |
+<!-- ==================== TECH STACK ==================== -->
+<div align="center">
 
----
+### ❄️ Tech Stack & Tools
 
-### GitHub Overview
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,java,git,github,vscode&theme=dark" alt="Tech Stack" />
+</a>
 
-<p align="left">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rohitkandari78&show_icons=true&theme=transparent&border_color=30363d&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitkandari78&layout=compact&theme=transparent&border_color=30363d&title_color=58a6ff" alt="Top Languages" />
-</p>
+</div>
 
----
+<br/>
 
-### Connect
+<!-- ==================== GITHUB STATS & STREAK ==================== -->
+<div align="center">
 
-[![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:rohitkandari148@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rohitkandari78)
-[![Instagram](https://img.shields.io/badge/Instagram-181717?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rohit_kandari_78?igsh=bW1sbjhnajFsd2xt)
+### 🧊 GitHub Analytics
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=rohitkandari78&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=E0F2FE&icon_color=38BDF8&text_color=CBD5E1" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=rohitkandari78&theme=tokyonight&hide_border=true&background=0b1120&ring=38BDF8&fire=BAE6FD&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=E0F2FE&dates=94A3B8" alt="GitHub Streak" />
+
+</div>
+
+<br/>
+
+<!-- ==================== SNAKE / CONTRIBUTION ==================== -->
+<div align="center">
+
+### 🌨️ Contribution Activity
+
+<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+</div>
+
+<br/>
+
+<!-- ==================== CONNECT WITH ME ==================== -->
+<div align="center">
+
+### 🌐 Connect With Me
+
+<a href="https://www.instagram.com/rohit_kandari_78?igsh=bW1sbjhnajFsd2xt" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:YOUR-EMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:38BDF8,100:A78BFA&height=110&section=footer" width="100%" />
+
+</div>
