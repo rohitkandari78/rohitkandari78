@@ -16,18 +16,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohitkandari78&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitkandari78&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rohitkandari78&theme=tokyonight&hide_border=true&background=0D1117" />
-</div>
-
----
 
 
 <!-- Snake Game Repo View -->
