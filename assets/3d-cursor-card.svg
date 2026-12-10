@@ -73,13 +73,7 @@
     <text x="74" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
       <tspan fill="#FDE047">}</tspan><tspan fill="#E2E8F0">;</tspan>
     </text>
-
-    <!-- Blinking Terminal Cursor -->
-    <rect x="96" y="189" width="8" height="16" rx="1.5" fill="#F0ABFC" filter="url(#glow)">
-      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
+    
   <!-- Right Side: 3D Isometric Cube -->
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="4s" repeatCount="indefinite"/>
